@@ -20,7 +20,7 @@ endpoint.
 No Lean proof of irrationality is claimed yet. The repository currently
 contains a pinned Lean/Mathlib project, an expanded formalization-oriented
 working edition of the paper, exact finite certificate verification, a
-49-target declaration ledger, an external-input ledger, and CI/integrity
+49-target declaration ledger, an external-input ledger, and local integrity
 checks. The first checked proofs establish the generic integer-polynomial
 criterion, the real-series/Riemann-zeta bridge, both exact arithmetic integrals,
 the final rational margins, and interval-certificate soundness.
@@ -144,3 +144,9 @@ Repository code and infrastructure are distributed under the existing
 explicitly attributed to Aabir Fauzan as the author of the underlying
 mathematical manuscript; this repository does not represent the reconstruction
 as Fauzan's original source or as an author-approved revision.
+
+## Local verification
+
+Run `bash verify-local.sh` from a clean checkout on Linux with the dependencies installed locally. Python 3, the pinned Lean toolchain and mathlib dependencies.
+
+Keep verification local. Do not enable workflows, hosted computation or paid storage without explicit prior approval. Preserve scripts, certificates and results in version control.
